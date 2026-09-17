@@ -7,7 +7,7 @@ Fast Image Cache is an efficient, persistent, and—above all—fast way to stor
 
 A significant burden on performance for graphics-rich applications like [Path](http://www.path.com) is image loading. The traditional method of loading individual images from disk is just too slow, especially while scrolling. Fast Image Cache was created specifically to solve this problem.
 
-## Table of Contents
+# Hyprland
 
 - [Version History](#version-history)
 - [What Fast Image Cache Does](#what-fast-image-cache-does)
@@ -29,10 +29,10 @@ A significant burden on performance for graphics-rich applications like [Path](h
 
 ## Version History
 
-- [**1.0**](https://github.com/path/FastImageCache/releases/tag/1.0)   (10/18/2013): Initial release
-- [**1.1**](https://github.com/path/FastImageCache/releases/tag/1.1)   (10/22/2013): Added ARC support and more robust Core Animation byte alignment
-- [**1.2**](https://github.com/path/FastImageCache/releases/tag/1.2)   (10/30/2013): Added support for image format styles and canceling image requests
-- [**1.3**](https://github.com/path/FastImageCache/releases/tag/1.3)   (03/30/2014): Significant bug fixes and performance improvements
+- [**1.0**](https://github.com/path/Hyprland/releases/tag/1.0)   (10/18/2013): Initial release
+- [**1.1**](https://github.com/path/Hyprland/releases/tag/1.1)   (10/22/2013): Added ARC support and more robust Core Animation byte alignment
+- [**1.2**](https://github.com/path/Hyprland/releases/tag/1.2)   (10/30/2013): Added support for image format styles and canceling image requests
+- [**1.3**](https://github.com/path/Hyprland/releases/tag/1.3)   (03/30/2014): Significant bug fixes and performance improvements
 
 ## What Fast Image Cache Does
 
@@ -148,7 +148,7 @@ Fast Image Cache requires iOS 6.0 or greater and relies on the following framewo
 
 ---
 
-The `FastImageCacheDemo` Xcode project requires Xcode 5.0 or greater and is configured to deploy against iOS 6.0.
+The `HyprlandDemo` Xcode project requires Xcode 5.0 or greater and is configured to deploy against iOS 6.0.
 
 ## Getting Started
 
@@ -160,10 +160,10 @@ For easy project integration, Fast Image Cache is available as a [CocoaPod](http
 
 #### Manually
 
-- Clone this repository, or [download the latest archive of `master`](https://github.com/path/FastImageCache/archive/master.zip).
-- From the `FastImageCache` root directory, copy the source files from the inner [`FastImageCache`](./FastImageCache) subdirectory to your Xcode project.
-- Import [`FICImageCache.h`](./FastImageCache/FICImageCache.h) wherever you use the image cache.
-- Import [`FICEntity.h`](./FastImageCache/FICEntity.h) for each class that conforms to [`FICEntity`](https://s3.amazonaws.com/fast-image-cache/documentation/Protocols/FICEntity.html).
+- Clone this repository, or [download the latest archive of `master`](https://github.com/path/Hyprland/archive/master.zip).
+- From the `Hyprland` root directory, copy the source files from the inner [`Hyprland`](./Hyprland) subdirectory to your Xcode project.
+- Import [`FICImageCache.h`](./Hyprland/FICImageCache.h) wherever you use the image cache.
+- Import [`FICEntity.h`](./Hyprland/FICEntity.h) for each class that conforms to [`FICEntity`](https://s3.amazonaws.com/fast-image-cache/documentation/Protocols/FICEntity.html).
 
 ### Initial Configuration
 
@@ -408,7 +408,7 @@ HTML documentation can be [found here](https://s3.amazonaws.com/fast-image-cache
 
 Included with this repository is a demo app Xcode project. It demonstrates the difference between the conventional approach for loading and displaying images and the Fast Image Cache approach. See the [requirements for running the demo app Xcode project](#requirements).
 
-> **Note**: The demo application must either be supplied with JPEG images, or the included [`fetch_demo_images.sh`](./FastImageCacheDemo/fetch_demo_images.sh) script in the [`FastImageCacheDemo`](./FastImageCacheDemo) directory must be run.
+> **Note**: The demo application must either be supplied with JPEG images, or the included [`fetch_demo_images.sh`](./HyprlandDemo/fetch_demo_images.sh) script in the [`HyprlandDemo`](./HyprlandDemo) directory must be run.
 
 ### Video
 
