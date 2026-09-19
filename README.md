@@ -7,7 +7,7 @@ Fast Image Cache is an efficient, persistent, and—above all—fast way to stor
 
 A significant burden on performance for graphics-rich applications like [Path](http://www.path.com) is image loading. The traditional method of loading individual images from disk is just too slow, especially while scrolling. Fast Image Cache was created specifically to solve this problem.
 
-# Hyprland
+# files
 
 - [Version History](#version-history)
 - [What Fast Image Cache Does](#what-fast-image-cache-does)
